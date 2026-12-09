@@ -18,6 +18,8 @@ ASSETS = SRC / "assets"
 
 SITE = json.loads((DATA / "site.json").read_text(encoding="utf-8"))
 SUBJECTS = ["math", "physics", "chemistry"]
+# 化学页保留为独立目录，供直接链接访问；不进入主站与各科页的公开导航。
+NAV_KEYS = {"math", "physics"}
 
 # 各学科页突出展示的荣誉（索引对应 site.honors）
 SUBJECT_HONORS = {"math": [0, 3], "physics": [2, 3], "chemistry": [1, 0]}
@@ -186,6 +188,8 @@ def rel(path):
 def render_subjnav(cur):
     items = ['<a href="../">主页</a>']
     for s in SITE["sites"]:
+        if s["key"] not in NAV_KEYS and s["key"] != cur:
+            continue
         on = " on" if s["key"] == cur else ""
         items.append(f'<a class="{on.strip()}" href="{rel(s["path"])}">{s["name"]}</a>')
     return "\n".join(items)
@@ -194,7 +198,7 @@ def render_subjnav(cur):
 def render_cross(cur):
     out = []
     for s in SITE["sites"]:
-        if s["key"] == cur:
+        if s["key"] == cur or s["key"] not in NAV_KEYS:
             continue
         out.append(f'<a href="{rel(s["path"])}"><b>{s["name"]}</b><i>{esc(s["desc"])}</i></a>')
     return "\n".join(out)

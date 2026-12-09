@@ -34,7 +34,7 @@ new_cases = '''  <section data-page-node-id="ut8zskzISvKBcFq209J8vJ">
     <div class="sec-title"><span class="dot"></span>真实提分案例<small>诊断式教学，效果看得见</small></div>
 
     <div class="case case-real">
-      <div class="head"><span class="tag-pill">案例 · 高一</span><span class="title">杨同学 · 江苏某重点高中</span></div>
+      <div class="head"><span class="tag-pill">案例 · 高一</span><span class="title">杨同学</span></div>
       <div class="cmeta">高一阶段性测试：物理 <b class="lo">50</b> / 化学 79 / 数学 121（物理为三科头号短板，但多数失分是"学过没用出来"）</div>
       <div class="cblock"><span class="ct">诊断</span>把 50 分的物理卷逐题拆到题号：单选 4（加速度方向）、实验 12（纸带逐差法）、15/16（多过程综合）…… 失分集中在运动学综合 + 实验；国庆补过的"逐差法""Nₐ 陷阱"考场上仍错——属于"听懂没练熟"，不是知识盲区。</div>
       <div class="cblock"><span class="ct">我的动作</span>不重讲新课，按"错题重做 → 同类题闭环"推进；多过程题强制先画过程图再列式；Nₐ 陷阱做成 6 条检查清单逐题打勾。</div>
@@ -42,7 +42,7 @@ new_cases = '''  <section data-page-node-id="ut8zskzISvKBcFq209J8vJ">
     </div>
 
     <div class="case case-real">
-      <div class="head"><span class="tag-pill">案例 · 初三</span><span class="title">琪琪 · 北京通州（初三物理）</span></div>
+      <div class="head"><span class="tag-pill">案例 · 初三</span><span class="title">琪同学</span></div>
       <div class="cmeta">9 月月考：电流方向 / 串联"送分题"丢分，比热容实验单题 −5</div>
       <div class="cblock"><span class="ct">诊断</span>逐题定位失分：第 8/9 题（电流方向规定、串联电流相等）这类概念题丢分最冤；第 25 题比热容实验 −5 是全卷单题最大失分；实验题标准表述（验电器原理）写不准。</div>
       <div class="cblock"><span class="ct">关键发现</span>凡课上练过套路的都拿了分（比热容计算、电表读数、图像题全对）——印证"听懂了没练熟"。物理学习热情明显高于数学。</div>
@@ -50,7 +50,7 @@ new_cases = '''  <section data-page-node-id="ut8zskzISvKBcFq209J8vJ">
     </div>
 
     <div class="case case-real">
-      <div class="head"><span class="tag-pill">案例 · 六年级</span><span class="title">小宇（化名）· 六年级数学</span></div>
+      <div class="head"><span class="tag-pill">案例 · 六年级</span><span class="title">宇同学 · 六年级数学</span></div>
       <div class="cmeta">应用题"单位 1"理解不到位，拆题写关系式习惯没形成</div>
       <div class="cblock"><span class="ct">诊断</span>计算能力强、基础扎实，短板是应用题——单位"1"抽象、不会把文字转成数量关系式。</div>
       <div class="cblock"><span class="ct">我的动作</span>8 课搭建"单位 1 拆解"体系（差量对应、比的应用、分数乘除、圆与组合图形……），每课配备课计划 + 学生练习 + 四步卡 + 答案解析 + 动画。</div>
@@ -85,8 +85,8 @@ for a, b in repl:
 fb = '''  <section data-page-node-id="fb-sample-sec">
     <div class="sec-title"><span class="dot"></span>课后反馈示例<small>每课向家长同步，脱敏展示</small></div>
     <div class="fb-sample">
-      <div class="fb-h">— 林老师发给琪琪家长的课后反馈（节选）—</div>
-      琪琪家长，第六次课（方差）上完了，跟您反馈一下今天课上暴露的问题。其实还是那几个老问题，重点说两点：<br><br>
+      <div class="fb-h">— 林老师发给琪同学家长的课后反馈（节选）—</div>
+      琪同学家长，第六次课（方差）上完了，跟您反馈一下今天课上暴露的问题。其实还是那几个老问题，重点说两点：<br><br>
       1. <b>熟练度还是欠火候，复习得跟上。</b>课堂这两小时效果是不错的，她一听就懂；但光靠上课、课后不复习，到下周就容易回生。<br>
       2. <b>计算这块还得盯。</b>方差这一章数据量大，特别容易算错。后面我会继续关注她的计算习惯、书写规范，还有读题的仔细程度。<br><br>
       她底子不差，就是"练得不够、课后没收住"。复习抓起来、计算习惯养好，能稳上来，咱们一起盯，继续加油。

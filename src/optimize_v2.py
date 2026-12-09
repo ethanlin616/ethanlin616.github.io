@@ -246,19 +246,19 @@ PORTRAIT = """  <!-- v2:portrait -->
     <div class="pf">
       <div class="ph"><span class="pt">A 型</span><span class="pn">单科塌方</span></div>
       <div class="pd"><span class="lb">你会看到</span>某一科突然掉下去，其他科还行，孩子自己也说「不知道为什么会错」。</div>
-      <div class="act"><b>真实案例：</b>杨同学 · 物理 50 / 化学 79 / 数学 121。<br><b>我的动作：</b><span class="hi">补考场提取，不补新课</span>——重做错题 + 同类题闭环，而不是把课本再讲一遍。</div>
+      <div class="act"><b>真实案例：</b>杨同学 · 物理 50 / 化学 79 / 数学 121。<br><b>我的做法：</b><span class="hi">补考场提取，不补新课</span>——重做错题 + 同类题闭环，而不是把课本再讲一遍。</div>
     </div>
 
     <div class="pf">
       <div class="ph"><span class="pt">B 型</span><span class="pn">听懂就过</span></div>
       <div class="pd"><span class="lb">你会看到</span>上课点头、作业会写，一考就掉分；一问都说会，一看卷子全是「不该错的」。</div>
-      <div class="act"><b>真实案例：</b>琪琪 · 初三物理，练过套路的题全对，概念辨析题连丢 4 道。<br><b>我的动作：</b><span class="hi">建练习闭环 + 话术清单</span>——把「听懂」按天拆成可检验的小动作。</div>
+      <div class="act"><b>真实案例：</b>琪同学 · 初三物理，练过套路的题全对，概念辨析题连丢 4 道。<br><b>我的做法：</b><span class="hi">建练习闭环 + 话术清单</span>——把「听懂」按天拆成可检验的小动作。</div>
     </div>
 
     <div class="pf">
       <div class="ph"><span class="pt">C 型</span><span class="pn">算得快，读不懂</span></div>
       <div class="pd"><span class="lb">你会看到</span>计算又准又快，一碰应用题就卡；不是不会算，是不知道题目在问什么。</div>
-      <div class="act"><b>真实案例：</b>小宇 · 六年级数学，卡在「单位 1」和数量关系式。<br><b>我的动作：</b><span class="hi">补「文字→关系式」的翻译</span>——四步卡固定流程，8 课搭成体系。</div>
+      <div class="act"><b>真实案例：</b>宇同学 · 六年级数学，卡在「单位 1」和数量关系式。<br><b>我的做法：</b><span class="hi">补「文字→关系式」的翻译</span>——四步卡固定流程，8 课搭成体系。</div>
     </div>
 
     <div class="track">三种类型教学动作完全不同：A 补提取、B 补闭环、C 补翻译 · 这也是我不接「统一进度班」的原因</div>

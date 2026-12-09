@@ -16,7 +16,7 @@ LGT = "/System/Library/Fonts/STHeiti Light.ttc"
 COVERS = {
     "cover-www.png": {
         "badge": "林老师 · 北京一对一提分",
-        "title": "小学数学 · 初中数物化 · 高中物理",
+        "title": "小学数学 · 初中数学/物理 · 高中物理",
         "title_size": 58,
         "sub": "先诊断后上课 · 每次课后有反馈 · 错题有跟踪",
         "foot": "清华大学 3 年联合培养 · 硕士　|　4 年一线提分经验　|　家长续费率 90%",
